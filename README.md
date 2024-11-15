@@ -12,7 +12,7 @@
 
 ## <img alt="" src="./doc/readme-image/readme-icon-introduction.png" style="display: inline-block;" width=3%/> 1 介绍
 
-[typext4cj](https://gitcode.com/changjun/assert4cj.git) 是一个不依赖于任何第三方的纯语言类型扩展库。
+[typext4cj](https://gitcode.com/Cangjie-SIG/typext4cj.git) 是一个不依赖于任何第三方的纯语言类型扩展库。
 
 ### 1.1 项目特性
 
@@ -39,7 +39,8 @@
 - `Option<T>`
   - `unwrap`
   - `unwrapOr`
-  - `map`
+  - `tryMap`
+    - `map` 命名 `SDK` 不支持了()
   - `mapOr`
 - `Result<T,E>`
   - `Ok(T)`
