@@ -1,0 +1,15 @@
+[dependencies]
+
+# @formatter:off
+[package]
+  cjc-version = "0.54.3"
+  compile-option = ""
+  description = "typext4cj 是一个仓颉语言类型的扩展库(Lambda 命名函数,命名元组,...)."
+  link-option = ""
+  name = "typext4cj"
+  output-type = "static"
+  src-dir = "src/main/cangjie"
+  target-dir = ""
+  version = "0.1.0"
+  package-configuration = {}
+# @formatter:on

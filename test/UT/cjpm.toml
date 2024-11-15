@@ -1,0 +1,20 @@
+# @formatter:off
+[dependencies]
+  typext4cj = { path = "../../../typext4cj", version = "0.1.0" }
+# @formatter:on
+
+[test-dependencies]
+
+# @formatter:off
+[package]
+  cjc-version = "0.54.3"
+  compile-option = ""
+  description = "The ut project submodule of typext4cj"
+  link-option = ""
+  name = "typext4cj_ut"
+  output-type = "static"
+  src-dir = "src/test/cangjie"
+  target-dir = ""
+  version = "0.1.0"
+  package-configuration = { }
+# @formatter:on
