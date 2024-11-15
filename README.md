@@ -143,6 +143,10 @@
 
 ### 3.2 功能示例
 
+详见 [feature_api](./doc/feature_api.md)
+
+### 3.2 功能示例
+
 ```cj
 // QuadraFunction
 func funcQuadraFunction(
